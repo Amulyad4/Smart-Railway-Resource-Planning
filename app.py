@@ -6,7 +6,6 @@ import numpy as np
 
 st.set_page_config(page_title="Smart Railway Resource Planner", layout="wide")
 
-# Custom Dark Theme Styling
 st.markdown("""
 <style>
 body {
